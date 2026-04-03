@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary brand colors -->
+    <color name="colorPrimary">#1A237E</color>
+    <color name="colorPrimaryDark">#0D1757</color>
+    <color name="colorPrimaryLight">#534BAE</color>
+    <color name="colorOnPrimary">#FFFFFF</color>
+
+    <!-- Accent -->
+    <color name="colorAccent">#FF6F00</color>
+    <color name="colorAccentLight">#FFA040</color>
+
+    <!-- Background & Surface -->
+    <color name="colorBackground">#F0F2F8</color>
+    <color name="colorSurface">#FFFFFF</color>
+
+    <!-- Text -->
+    <color name="colorTextPrimary">#1A1A2E</color>
+    <color name="colorTextSecondary">#6B7280</color>
+
+    <!-- Progress bar background -->
+    <color name="colorProgressBg">#E0E0E0</color>
+
+    <!-- Timer button states -->
+    <color name="colorStart">#2E7D32</color>
+    <color name="colorStop">#C62828</color>
+</resources>

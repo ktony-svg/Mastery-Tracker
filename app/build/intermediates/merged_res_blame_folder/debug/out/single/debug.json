@@ -1,0 +1,122 @@
+[
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\8.2\\com.example.masterytracker.app-merged_res-33:\\drawable_bg_emoji_selected.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\8.2\\com.example.masterytracker.app-main-35:\\drawable\\bg_emoji_selected.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\8.2\\com.example.masterytracker.app-merged_res-33:\\mipmap-hdpi_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\8.2\\com.example.masterytracker.app-main-35:\\mipmap-hdpi\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\8.2\\com.example.masterytracker.app-merged_res-33:\\drawable_ic_launcher_foreground.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\8.2\\com.example.masterytracker.app-main-35:\\drawable\\ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.example.masterytracker.app-merged_res-33:/layout_activity_main.xml.flat",
+        "source": "com.example.masterytracker.app-main-35:/layout/activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\8.2\\com.example.masterytracker.app-merged_res-33:\\menu_menu_main.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\8.2\\com.example.masterytracker.app-main-35:\\menu\\menu_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\8.2\\com.example.masterytracker.app-merged_res-33:\\mipmap_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\8.2\\com.example.masterytracker.app-main-35:\\mipmap\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\8.2\\com.example.masterytracker.app-merged_res-33:\\mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\8.2\\com.example.masterytracker.app-main-35:\\mipmap-anydpi-v26\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\8.2\\com.example.masterytracker.app-merged_res-33:\\mipmap-xxxhdpi_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\8.2\\com.example.masterytracker.app-main-35:\\mipmap-xxxhdpi\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\8.2\\com.example.masterytracker.app-merged_res-33:\\mipmap-hdpi_ic_launcher.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\8.2\\com.example.masterytracker.app-main-35:\\mipmap-hdpi\\ic_launcher.xml"
+    },
+    {
+        "merged": "com.example.masterytracker.app-merged_res-33:/layout_activity_register.xml.flat",
+        "source": "com.example.masterytracker.app-main-35:/layout/activity_register.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\8.2\\com.example.masterytracker.app-merged_res-33:\\layout_activity_sessions.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\8.2\\com.example.masterytracker.app-main-35:\\layout\\activity_sessions.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\8.2\\com.example.masterytracker.app-merged_res-33:\\layout_item_hobby.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\8.2\\com.example.masterytracker.app-main-35:\\layout\\item_hobby.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\8.2\\com.example.masterytracker.app-merged_res-33:\\layout_activity_hobby_detail.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\8.2\\com.example.masterytracker.app-main-35:\\layout\\activity_hobby_detail.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\8.2\\com.example.masterytracker.app-merged_res-33:\\mipmap-xxhdpi_ic_launcher.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\8.2\\com.example.masterytracker.app-main-35:\\mipmap-xxhdpi\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\8.2\\com.example.masterytracker.app-merged_res-33:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\8.2\\com.example.masterytracker.app-main-35:\\mipmap-anydpi-v26\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\8.2\\com.example.masterytracker.app-merged_res-33:\\layout-land_activity_hobby_detail.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\8.2\\com.example.masterytracker.app-main-35:\\layout-land\\activity_hobby_detail.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\8.2\\com.example.masterytracker.app-merged_res-33:\\mipmap-xhdpi_ic_launcher.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\8.2\\com.example.masterytracker.app-main-35:\\mipmap-xhdpi\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\8.2\\com.example.masterytracker.app-merged_res-33:\\mipmap-xxhdpi_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\8.2\\com.example.masterytracker.app-main-35:\\mipmap-xxhdpi\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\8.2\\com.example.masterytracker.app-merged_res-33:\\drawable_bg_input.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\8.2\\com.example.masterytracker.app-main-35:\\drawable\\bg_input.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\8.2\\com.example.masterytracker.app-merged_res-33:\\mipmap-xhdpi_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\8.2\\com.example.masterytracker.app-main-35:\\mipmap-xhdpi\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\8.2\\com.example.masterytracker.app-merged_res-33:\\layout_item_session.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\8.2\\com.example.masterytracker.app-main-35:\\layout\\item_session.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\8.2\\com.example.masterytracker.app-merged_res-33:\\mipmap-mdpi_ic_launcher.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\8.2\\com.example.masterytracker.app-main-35:\\mipmap-mdpi\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\8.2\\com.example.masterytracker.app-merged_res-33:\\layout-land_activity_main.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\8.2\\com.example.masterytracker.app-main-35:\\layout-land\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\8.2\\com.example.masterytracker.app-merged_res-33:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\8.2\\com.example.masterytracker.app-main-35:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\8.2\\com.example.masterytracker.app-merged_res-33:\\mipmap-mdpi_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\8.2\\com.example.masterytracker.app-main-35:\\mipmap-mdpi\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\8.2\\com.example.masterytracker.app-merged_res-33:\\layout_dialog_save_session.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\8.2\\com.example.masterytracker.app-main-35:\\layout\\dialog_save_session.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\8.2\\com.example.masterytracker.app-merged_res-33:\\menu_menu_hobby_detail.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\8.2\\com.example.masterytracker.app-main-35:\\menu\\menu_hobby_detail.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\8.2\\com.example.masterytracker.app-merged_res-33:\\layout_activity_add_edit_hobby.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\8.2\\com.example.masterytracker.app-main-35:\\layout\\activity_add_edit_hobby.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\8.2\\com.example.masterytracker.app-merged_res-33:\\mipmap-xxxhdpi_ic_launcher.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\8.2\\com.example.masterytracker.app-main-35:\\mipmap-xxxhdpi\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\8.2\\com.example.masterytracker.app-merged_res-33:\\mipmap_ic_launcher.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\8.2\\com.example.masterytracker.app-main-35:\\mipmap\\ic_launcher.xml"
+    }
+]
