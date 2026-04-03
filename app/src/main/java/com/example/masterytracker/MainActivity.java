@@ -127,19 +127,46 @@ public class MainActivity extends AppCompatActivity implements HobbyAdapter.OnHo
 
     @Override
     public boolean onOptionsItemSelected(MenuItem item) {
-        if (item.getItemId() == R.id.action_about) {
-            new AlertDialog.Builder(this)
-                    .setTitle("About Mastery Tracker")
-                    .setMessage("Track your journey to mastery!\n\n" +
-                            "Based on the 10,000 hour rule — the idea that deliberate practice " +
-                            "over approximately 10,000 hours leads to mastery in any skill.\n\n" +
-                            "• Tap a hobby to view details & start a session\n" +
-                            "• Long-press a hobby to delete it\n" +
-                            "• Long-press a session to delete it")
-                    .setPositiveButton("Got it!", null)
-                    .show();
+        int id = item.getItemId();
+        if (id == R.id.action_about) {
+            showAboutDialog();
+            return true;
+        } else if (id == R.id.action_logout) {
+            showLogoutDialog();
             return true;
         }
         return super.onOptionsItemSelected(item);
+    }
+
+    private void showAboutDialog() {
+        new AlertDialog.Builder(this)
+                .setTitle("About Mastery Tracker")
+                .setMessage("Track your journey to mastery!\n\n" +
+                        "Based on the 10,000 hour rule — the idea that deliberate practice " +
+                        "over approximately 10,000 hours leads to mastery in any skill.\n\n" +
+                        "• Tap a hobby to view details & start a session\n" +
+                        "• Long-press a hobby to delete it\n" +
+                        "• Long-press a session to delete it")
+                .setPositiveButton("Got it!", null)
+                .show();
+    }
+
+    private void showLogoutDialog() {
+        new AlertDialog.Builder(this)
+                .setTitle("Logout")
+                .setMessage("Are you sure you want to log out? This will reset your profile (hobbies will remain).")
+                .setPositiveButton("Logout", (dialog, which) -> {
+                    SharedPreferences prefs = getSharedPreferences("UserPrefs", MODE_PRIVATE);
+                    SharedPreferences.Editor editor = prefs.edit();
+                    editor.clear(); // Reset profile info
+                    editor.apply();
+
+                    Intent intent = new Intent(this, RegisterActivity.class);
+                    intent.setFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_CLEAR_TASK);
+                    startActivity(intent);
+                    finish();
+                })
+                .setNegativeButton("Cancel", null)
+                .show();
     }
 }

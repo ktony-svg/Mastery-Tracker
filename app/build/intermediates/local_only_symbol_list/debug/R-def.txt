@@ -18,6 +18,7 @@ drawable bg_input
 drawable ic_launcher_foreground
 id action_about
 id action_edit
+id action_logout
 id appBarLayout
 id btnRegister
 id btnSaveHobby

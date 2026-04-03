@@ -3144,6 +3144,7 @@ int id action_context_bar 0x7f08003c
 int id action_divider 0x7f08003d
 int id action_edit 0x7f08003e
 int id action_image 0x7f08003f
+int id action_logout 0x7f080223
 int id action_menu_divider 0x7f080040
 int id action_menu_presenter 0x7f080041
 int id action_mode_bar 0x7f080042

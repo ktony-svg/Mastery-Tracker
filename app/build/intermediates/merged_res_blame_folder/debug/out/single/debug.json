@@ -12,8 +12,8 @@
         "source": "C:\\Users\\USER\\.gradle\\daemon\\8.2\\com.example.masterytracker.app-main-35:\\drawable\\ic_launcher_foreground.xml"
     },
     {
-        "merged": "com.example.masterytracker.app-merged_res-33:/layout_activity_main.xml.flat",
-        "source": "com.example.masterytracker.app-main-35:/layout/activity_main.xml"
+        "merged": "com.example.masterytracker.app-merged_res-33:/menu_menu_main.xml.flat",
+        "source": "com.example.masterytracker.app-main-35:/menu/menu_main.xml"
     },
     {
         "merged": "C:\\Users\\USER\\.gradle\\daemon\\8.2\\com.example.masterytracker.app-merged_res-33:\\menu_menu_main.xml.flat",
@@ -34,10 +34,6 @@
     {
         "merged": "C:\\Users\\USER\\.gradle\\daemon\\8.2\\com.example.masterytracker.app-merged_res-33:\\mipmap-hdpi_ic_launcher.xml.flat",
         "source": "C:\\Users\\USER\\.gradle\\daemon\\8.2\\com.example.masterytracker.app-main-35:\\mipmap-hdpi\\ic_launcher.xml"
-    },
-    {
-        "merged": "com.example.masterytracker.app-merged_res-33:/layout_activity_register.xml.flat",
-        "source": "com.example.masterytracker.app-main-35:/layout/activity_register.xml"
     },
     {
         "merged": "C:\\Users\\USER\\.gradle\\daemon\\8.2\\com.example.masterytracker.app-merged_res-33:\\layout_activity_sessions.xml.flat",
@@ -78,6 +74,10 @@
     {
         "merged": "C:\\Users\\USER\\.gradle\\daemon\\8.2\\com.example.masterytracker.app-merged_res-33:\\mipmap-xhdpi_ic_launcher_round.xml.flat",
         "source": "C:\\Users\\USER\\.gradle\\daemon\\8.2\\com.example.masterytracker.app-main-35:\\mipmap-xhdpi\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\USER\\.gradle\\daemon\\8.2\\com.example.masterytracker.app-merged_res-33:\\layout_activity_register.xml.flat",
+        "source": "C:\\Users\\USER\\.gradle\\daemon\\8.2\\com.example.masterytracker.app-main-35:\\layout\\activity_register.xml"
     },
     {
         "merged": "C:\\Users\\USER\\.gradle\\daemon\\8.2\\com.example.masterytracker.app-merged_res-33:\\layout_item_session.xml.flat",
